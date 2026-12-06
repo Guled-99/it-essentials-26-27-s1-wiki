@@ -1,11 +1,11 @@
 # Personages
 
-De belangrijkste personages uit dit universum.
+De belangrijkste leden van de Straw Hat Pirates.
 
-Vervang de drie regels met `VUL AAN` door echte personages, en vul de tabel verder aan tot ze er **minstens vijf** bevat.
-
-| Naam | Rol | Eerste verschijning |
-|---|---|---|
-| VUL AAN | VUL AAN | VUL AAN |
-| VUL AAN | VUL AAN | VUL AAN |
-| VUL AAN | VUL AAN | VUL AAN |
+| Naam            | Rol       | Eerste verschijning |
+| --------------- | --------- | ------------------- |
+| Monkey D. Luffy | Captain   | Romance Dawn        |
+| Roronoa Zoro    | Swordsman | Shells Town         |
+| Nami            | Navigator | Orange Town         |
+| Usopp           | Sniper    | Syrup Village       |
+| Sanji           | Cook      | Baratie             |
